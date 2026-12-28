@@ -1,0 +1,18 @@
+# Cadangan database bisa berisi data pasien: jangan pernah diunggah
+backup/
+*-db-*.sql
+*.sql.gz
+
+# Rahasia dan pengaturan lokal
+.env
+config/*.local.php
+
+# QRIS asli
+assets/img/qris.png
+
+# Berkas sementara
+*.log
+*.zip
+.vscode/
+.DS_Store
+Thumbs.db
